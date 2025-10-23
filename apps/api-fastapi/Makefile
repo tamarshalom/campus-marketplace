@@ -1,7 +1,7 @@
 # Campus Market FastAPI Makefile
 # Note: Makefile commands must be indented with TAB characters, not spaces
 
-.PHONY: dev db-up db-rev worker lint help
+.PHONY: dev db-up db-rev worker ingest-docs lint help
 
 # Default target
 help:
@@ -10,6 +10,7 @@ help:
 	@echo "  db-up   - Run alembic upgrade head"
 	@echo "  db-rev  - Run alembic revision --autogenerate with message"
 	@echo "  worker  - Run the event processor worker"
+	@echo "  ingest-docs - Ingest university documents for AI search"
 	@echo "  lint    - Run ruff and black to format code"
 
 # Run development server with live reload
@@ -28,6 +29,12 @@ db-rev:
 # Run the event processor worker
 worker:
 	python workers/event_processor.py
+
+# Ingest university documents for AI search
+ingest-docs:
+	@echo "Ingesting university documents..."
+	@python -m rag.ingest
+	@echo "Ingestion complete."
 
 # Lint and format code
 lint:

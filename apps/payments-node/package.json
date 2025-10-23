@@ -1,0 +1,49 @@
+{
+  "name": "campus-market-payments",
+  "version": "1.0.0",
+  "description": "Payment processing service for Campus Market",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.ts",
+    "test": "jest",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix"
+  },
+  "keywords": [
+    "payments",
+    "stripe",
+    "campus-market",
+    "nodejs",
+    "express"
+  ],
+  "author": "Campus Market Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "joi": "^17.11.0",
+    "pg": "^8.11.3",
+    "pino-http": "^11.0.0",
+    "redis": "^4.6.10",
+    "stripe": "^14.25.0",
+    "winston": "^3.11.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.9.1",
+    "eslint": "^8.53.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^6.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

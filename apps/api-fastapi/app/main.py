@@ -10,7 +10,7 @@ from fastapi.responses import JSONResponse
 
 # Import routers
 from app.routers import auth, media
-from app import listings, events, feed
+from app import listings, events, feed, social, transactions, librarian
 
 app = FastAPI(
     title="Campus Market API",
@@ -42,8 +42,10 @@ app.include_router(media.router, prefix="/api", tags=["Media"])
 app.include_router(listings.router, prefix="/api/listings", tags=["Listings"])
 app.include_router(events.router, prefix="/api/events", tags=["Events"])
 app.include_router(feed.router, prefix="/api/feed", tags=["Feed"])
+app.include_router(social.router, prefix="/api", tags=["Social"])
+app.include_router(transactions.router, prefix="/api", tags=["Transactions"])
+app.include_router(librarian.router, prefix="/api", tags=["Librarian"])
 # app.include_router(users.router, prefix="/api/users", tags=["Users"])
-# app.include_router(transactions.router, prefix="/api/transactions", tags=["Transactions"])
 # app.include_router(universities.router, prefix="/api/universities", tags=["Universities"])
 # app.include_router(reviews.router, prefix="/api/reviews", tags=["Reviews"])
 # app.include_router(reports.router, prefix="/api/reports", tags=["Reports"])

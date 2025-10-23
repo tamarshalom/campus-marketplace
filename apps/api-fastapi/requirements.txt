@@ -19,3 +19,18 @@ python-multipart
 pillow
 python-dotenv
 greenlet
+
+# For web scraping, chunking, and RAG pipelines
+langchain
+langchain-community
+langchain-text-splitters
+langchain-openai
+
+# For web page fetching
+httpx
+
+# For parsing HTML
+beautifulsoup4
+
+# For scheduling (if we run it internally)
+apscheduler
